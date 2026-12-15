@@ -1,9 +1,9 @@
 {
- "web": 6,
- "zip": "bundles/web-6.zip",
- "checksum": "b72e1fe06befb8c99bc907b94071fadc37c1453edd50da0c15106c88fd22ab9a",
- "notes": "Behind-the-scenes fixes",
+ "web": 7,
+ "zip": "bundles/web-7.zip",
+ "checksum": "14e955845debe29658fbc18290b8e1cebca80f52776f4eb4e091e67d144f0563",
+ "notes": "Weights carry forward, add a set, and sync your gym session from Garmin",
  "minNative": 3,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-15T10:47:25.173Z"
+ "released": "2026-12-15T12:09:44.797Z"
 }
