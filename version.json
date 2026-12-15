@@ -1,9 +1,9 @@
 {
- "web": 4,
- "zip": "bundles/web-4.zip",
- "checksum": "ce4efafb4a0a9566187dad5ff506ee0f58186900e9b31b51c3d4429b17d7ce2f",
- "notes": "Fix: workouts from Garmin no longer double up with ones you logged yourself.",
+ "web": 5,
+ "zip": "bundles/web-5.zip",
+ "checksum": "c57b64fa172af21c2aa65d64611fcbb8ca6ac2614e9135997e86099c9c7aa417",
+ "notes": "Send planned runs, rides and swims to your Garmin through Intervals.icu",
  "minNative": 3,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-15T02:33:05.679Z"
+ "released": "2026-12-15T03:04:22.896Z"
 }
