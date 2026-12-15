@@ -1,0 +1,8 @@
+{
+ "web": 1,
+ "zip": "bundles/web-1.zip",
+ "notes": "First automatic-update build.",
+ "minNative": 1,
+ "apk": "apk/Training-Log.apk",
+ "released": "2026-12-15T01:36:23.007Z"
+}
