@@ -1,9 +1,9 @@
 {
- "web": 5,
- "zip": "bundles/web-5.zip",
- "checksum": "c57b64fa172af21c2aa65d64611fcbb8ca6ac2614e9135997e86099c9c7aa417",
- "notes": "Send planned runs, rides and swims to your Garmin through Intervals.icu",
+ "web": 6,
+ "zip": "bundles/web-6.zip",
+ "checksum": "b72e1fe06befb8c99bc907b94071fadc37c1453edd50da0c15106c88fd22ab9a",
+ "notes": "Behind-the-scenes fixes",
  "minNative": 3,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-15T03:04:22.896Z"
+ "released": "2026-12-15T10:47:25.173Z"
 }
