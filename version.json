@@ -1,8 +1,9 @@
 {
- "web": 2,
- "zip": "bundles/web-2.zip",
- "notes": "New: Add workout with search, any activity type, weights that adjust to your reps, session time ranges and more.",
- "minNative": 1,
+ "web": 3,
+ "zip": "bundles/web-3.zip",
+ "checksum": "0e55ece2cea16be915d99f73a4d9f9ad58d51bc4d6d180a83fff8d86ccac5167",
+ "notes": "Update fix: automatic updates now install reliably.",
+ "minNative": 3,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-15T02:21:38.699Z"
+ "released": "2026-12-15T02:27:01.507Z"
 }
