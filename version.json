@@ -1,9 +1,9 @@
 {
- "web": 7,
- "zip": "bundles/web-7.zip",
- "checksum": "14e955845debe29658fbc18290b8e1cebca80f52776f4eb4e091e67d144f0563",
- "notes": "Weights carry forward, add a set, and sync your gym session from Garmin",
- "minNative": 3,
+ "web": 8,
+ "zip": "bundles/web-8.zip",
+ "checksum": "a40d29f2721c358a1f2c438bf559574a20307f54e0bc455dd7a36b02f42f56f4",
+ "notes": "Reminders at your times, finished-workout alerts, plans follow your training days",
+ "minNative": 4,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-15T12:09:44.797Z"
+ "released": "2026-12-15T21:23:22.860Z"
 }
