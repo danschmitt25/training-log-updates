@@ -1,11 +1,11 @@
 {
- "web": 12,
- "zip": "bundles/web-12.zip",
- "checksum": "4b642eab8f7f8c0c328b9fb100f584fbf751e57f134e7f51a19bf0c5c2ec2db5",
- "notes": "Rides to Zwift",
+ "web": 13,
+ "zip": "bundles/web-13.zip",
+ "checksum": "3509d6b21f3d569051b6b6078c75b666323ca05107c583e46fe4aec5e2886810",
+ "notes": "Recovery shown for each day",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-16T20:37:42.603Z"
+ "released": "2026-12-16T22:37:54.737Z"
 }
