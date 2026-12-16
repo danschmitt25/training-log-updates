@@ -1,11 +1,11 @@
 {
- "web": 10,
- "zip": "bundles/web-10.zip",
- "checksum": "1eda83c381e782a1aa5abd5c83f3d7bffb63b9ebfd0f42bb39ff1f35decb3ede",
- "notes": "Progress photos, workout charts",
+ "web": 11,
+ "zip": "bundles/web-11.zip",
+ "checksum": "6d212c20c4f749ea9745b4dcef19ee8c31bb158919a4f288d408b18d8b9695fa",
+ "notes": "Fitness tests, recovery check, executed vs planned, Spartan prep",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-16T14:32:39.723Z"
+ "released": "2026-12-16T20:25:46.110Z"
 }
