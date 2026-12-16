@@ -1,9 +1,9 @@
 {
- "web": 8,
- "zip": "bundles/web-8.zip",
- "checksum": "a40d29f2721c358a1f2c438bf559574a20307f54e0bc455dd7a36b02f42f56f4",
- "notes": "Reminders at your times, finished-workout alerts, plans follow your training days",
+ "web": 9,
+ "zip": "bundles/web-9.zip",
+ "checksum": "87d6682aed0e16ce9d623ff781ff8834f39e5fdd5e3fb09302b2be9a7e8de09a",
+ "notes": "Workout charts and simpler workout cards",
  "minNative": 4,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-15T21:23:22.860Z"
+ "released": "2026-12-16T01:08:46.142Z"
 }
