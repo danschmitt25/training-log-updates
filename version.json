@@ -1,11 +1,11 @@
 {
- "web": 11,
- "zip": "bundles/web-11.zip",
- "checksum": "6d212c20c4f749ea9745b4dcef19ee8c31bb158919a4f288d408b18d8b9695fa",
- "notes": "Fitness tests, recovery check, executed vs planned, Spartan prep",
+ "web": 12,
+ "zip": "bundles/web-12.zip",
+ "checksum": "4b642eab8f7f8c0c328b9fb100f584fbf751e57f134e7f51a19bf0c5c2ec2db5",
+ "notes": "Rides to Zwift",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-16T20:25:46.110Z"
+ "released": "2026-12-16T20:37:42.603Z"
 }
