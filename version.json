@@ -1,9 +1,11 @@
 {
- "web": 9,
- "zip": "bundles/web-9.zip",
- "checksum": "87d6682aed0e16ce9d623ff781ff8834f39e5fdd5e3fb09302b2be9a7e8de09a",
- "notes": "Workout charts and simpler workout cards",
+ "web": 10,
+ "zip": "bundles/web-10.zip",
+ "checksum": "1eda83c381e782a1aa5abd5c83f3d7bffb63b9ebfd0f42bb39ff1f35decb3ede",
+ "notes": "Progress photos, workout charts",
  "minNative": 4,
+ "minBuild": 5,
+ "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-16T01:08:46.142Z"
+ "released": "2026-12-16T14:32:39.723Z"
 }
