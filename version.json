@@ -1,11 +1,11 @@
 {
- "web": 17,
- "zip": "bundles/web-17.zip",
- "checksum": "e949361e66f2fa10314072247cb4d5d83d571d6f855888ea8d3cad189f413b34",
- "notes": "Rest day button",
+ "web": 18,
+ "zip": "bundles/web-18.zip",
+ "checksum": "19ee5e69ab29864c95966bddacd4df5250ff790bf0af504b1d474041f2cacf26",
+ "notes": "Rest days on the calendar, back to month",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-17T11:27:11.124Z"
+ "released": "2026-12-17T13:26:37.556Z"
 }
