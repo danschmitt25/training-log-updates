@@ -1,11 +1,11 @@
 {
- "web": 14,
- "zip": "bundles/web-14.zip",
- "checksum": "2fc48a0c35c2a3779c66e95937e136cb1dfd03cc8bc3e5a52a7008771d19f556",
- "notes": "Race countdown is back",
+ "web": 15,
+ "zip": "bundles/web-15.zip",
+ "checksum": "39227b0c4d1cb8da99938d63b19857062cf383518b25e34d778c780099878912",
+ "notes": "Everything on one screen",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-17T02:04:42.304Z"
+ "released": "2026-12-17T02:08:30.982Z"
 }
