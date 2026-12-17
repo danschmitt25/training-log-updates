@@ -1,11 +1,11 @@
 {
- "web": 15,
- "zip": "bundles/web-15.zip",
- "checksum": "39227b0c4d1cb8da99938d63b19857062cf383518b25e34d778c780099878912",
- "notes": "Everything on one screen",
+ "web": 16,
+ "zip": "bundles/web-16.zip",
+ "checksum": "c4ead4f90e8b2f2ab516b264a24bad6173beb9c97e93dcfc5c9c07590191c97f",
+ "notes": "Effort rating in workout stats",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-17T02:08:30.982Z"
+ "released": "2026-12-17T02:32:10.380Z"
 }
