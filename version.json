@@ -1,11 +1,11 @@
 {
- "web": 18,
- "zip": "bundles/web-18.zip",
- "checksum": "19ee5e69ab29864c95966bddacd4df5250ff790bf0af504b1d474041f2cacf26",
- "notes": "Rest days on the calendar, back to month",
+ "web": 19,
+ "zip": "bundles/web-19.zip",
+ "checksum": "55041334ab3643dce3056ddb60669aa7ea8c09b603fc149766f358a01f9e6f89",
+ "notes": "Dumbbell weights made clear, and smarter setup questions",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-17T13:26:37.556Z"
+ "released": "2026-12-24T12:29:17.359Z"
 }
