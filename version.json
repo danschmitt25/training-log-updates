@@ -1,11 +1,11 @@
 {
- "web": 19,
- "zip": "bundles/web-19.zip",
- "checksum": "55041334ab3643dce3056ddb60669aa7ea8c09b603fc149766f358a01f9e6f89",
- "notes": "Dumbbell weights made clear, and smarter setup questions",
+ "web": 20,
+ "zip": "bundles/web-20.zip",
+ "checksum": "fc3f6d8f1eccaa0da797ae7388897354aa653a8c9ac13249b9f1e0bc32bba6f4",
+ "notes": "Every lift now shows exactly what to pick up",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-24T12:29:17.359Z"
+ "released": "2026-12-24T12:38:08.952Z"
 }
