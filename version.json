@@ -1,11 +1,11 @@
 {
- "web": 22,
- "zip": "bundles/web-22.zip",
- "checksum": "b7f76a0aa1387af52ef55715faea7e356bda34c37e38a79e9c9b9a98257f6353",
- "notes": "Carries grow with you, and kettlebells welcome",
+ "web": 23,
+ "zip": "bundles/web-23.zip",
+ "checksum": "4aa3c4bff5df30b43769488434bc691b610e95e3be198b73b94d10d8d918094d",
+ "notes": "Smoother setup for new people",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-24T13:12:13.346Z"
+ "released": "2026-12-27T15:53:16.266Z"
 }
