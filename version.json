@@ -1,11 +1,11 @@
 {
- "web": 25,
- "zip": "bundles/web-25.zip",
- "checksum": "5a82e74fb04c936d72adc085e5acfb54315163b5d737c9a9bbc5f6dd665a7ab9",
- "notes": "Quick feedback surveys",
+ "web": 26,
+ "zip": "bundles/web-26.zip",
+ "checksum": "8ad622073a6ca4b552f8101fb51c3d49403a26fd7eb927f73e6b9d6bac02502b",
+ "notes": "3D guides for every exercise, sauna logging and sauna day suggestions.",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-27T19:02:30.990Z"
+ "released": "2026-12-28T14:13:29.238Z"
 }
