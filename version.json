@@ -1,11 +1,11 @@
 {
- "web": 30,
- "zip": "bundles/web-30.zip",
- "checksum": "5146d4722f0348e316f23a88ed77f30201b5e5b33820bd150f5fd29de67900f3",
- "notes": "Already doing BODi, Peloton or a class? Bring it along and we'll plan around it. Plan building is more reliable too.",
+ "web": 31,
+ "zip": "bundles/web-31.zip",
+ "checksum": "1596ace80d8a4c6a38833bcc95c11f297833e155b1d78b97def6db93ec227f8e",
+ "notes": "Warm-up sets stay put, plan building recovers from dropped connections, and lots of small fixes",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-29T16:26:46.676Z"
+ "released": "2026-12-29T17:41:39.345Z"
 }
