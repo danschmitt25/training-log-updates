@@ -1,11 +1,11 @@
 {
- "web": 29,
- "zip": "bundles/web-29.zip",
- "checksum": "5ce5f2214fe9a2c3a4eb6a68c3ed0c33cd7beabfa27e2603638d6d8d0315beab",
- "notes": "Invite codes: type your code once and we'll build your plan. We now ask before sending anything to the AI that builds it.",
+ "web": 30,
+ "zip": "bundles/web-30.zip",
+ "checksum": "5146d4722f0348e316f23a88ed77f30201b5e5b33820bd150f5fd29de67900f3",
+ "notes": "Already doing BODi, Peloton or a class? Bring it along and we'll plan around it. Plan building is more reliable too.",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-29T15:33:34.020Z"
+ "released": "2026-12-29T16:26:46.676Z"
 }
