@@ -1,11 +1,12 @@
 {
- "web": 31,
- "zip": "bundles/web-31.zip",
- "checksum": "1596ace80d8a4c6a38833bcc95c11f297833e155b1d78b97def6db93ec227f8e",
- "notes": "Warm-up sets stay put, plan building recovers from dropped connections, and lots of small fixes",
+ "web": 32,
+ "label": "1.0",
+ "zip": "bundles/web-32.zip",
+ "checksum": "e4abaaf0977c7e78c12853c0a38b3451dfcf95c11db7ccc356f151273898e3cd",
+ "notes": "Welcome to version 1.0",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-29T17:41:39.345Z"
+ "released": "2026-12-29T17:53:04.201Z"
 }
