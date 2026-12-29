@@ -1,11 +1,11 @@
 {
- "web": 27,
- "zip": "bundles/web-27.zip",
- "checksum": "a4d6e2b3136f654ad35c9426986450f594321850b9296c2d44bb8667d893c3d4",
- "notes": "Your workout preview now shows every move, with the 3D coach one tap away.",
+ "web": 28,
+ "zip": "bundles/web-28.zip",
+ "checksum": "d57cfedc9765f8eb6db80ab00a1cafcd83646461212440788813ca0ef92404e6",
+ "notes": "The 3D coach now shows on every exercise in your workout, at an easier speed to follow.",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-29T03:22:23.025Z"
+ "released": "2026-12-29T03:45:10.104Z"
 }
