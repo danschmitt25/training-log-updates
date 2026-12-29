@@ -1,11 +1,11 @@
 {
- "web": 28,
- "zip": "bundles/web-28.zip",
- "checksum": "d57cfedc9765f8eb6db80ab00a1cafcd83646461212440788813ca0ef92404e6",
- "notes": "The 3D coach now shows on every exercise in your workout, at an easier speed to follow.",
+ "web": 29,
+ "zip": "bundles/web-29.zip",
+ "checksum": "5ce5f2214fe9a2c3a4eb6a68c3ed0c33cd7beabfa27e2603638d6d8d0315beab",
+ "notes": "Invite codes: type your code once and we'll build your plan. We now ask before sending anything to the AI that builds it.",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-29T03:45:10.104Z"
+ "released": "2026-12-29T15:33:34.020Z"
 }
