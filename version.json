@@ -1,12 +1,12 @@
 {
- "web": 34,
+ "web": 35,
  "label": "1.0",
- "zip": "bundles/web-34.zip",
- "checksum": "43c656664429f2d54ae1302babf93555ee39194e145734237e2f54d7428268d1",
- "notes": "The Feedback button is now green and easier to spot",
+ "zip": "bundles/web-35.zip",
+ "checksum": "e9b3fa0b935aa70fbc82174d1466e3f1b3ed7606a94d4732c4aed5744c5f1e5e",
+ "notes": "Popup titles and the Feedback link now fit properly",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-29T20:42:17.644Z"
+ "released": "2026-12-30T12:20:53.257Z"
 }
