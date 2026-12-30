@@ -1,12 +1,12 @@
 {
- "web": 36,
+ "web": 37,
  "label": "1.0",
- "zip": "bundles/web-36.zip",
- "checksum": "7f2332e1c2a85d7c238ef66dcb3470f616c7d0325fa7f69c7bffe22fa9ae3ef3",
- "notes": "New Progress tab: see every lift's trend, past sets and what to aim for next",
+ "zip": "bundles/web-37.zip",
+ "checksum": "f38b694dc0cb0f050809ac77d99b80a5d265f5dd741537e67b4dfff8a1ae27e5",
+ "notes": "Every muscle group covered, fresh small lifts each month, supersets your way, and a cleaner menu.",
  "minNative": 4,
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2026-12-30T13:32:34.369Z"
+ "released": "2026-12-30T14:29:20.538Z"
 }
