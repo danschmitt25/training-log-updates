@@ -8,5 +8,10 @@
  "minBuild": 5,
  "apkBuild": 6,
  "apk": "apk/Training-Log.apk",
- "released": "2027-01-01T18:49:37.691Z"
+ "released": "2027-01-01T18:49:37.691Z",
+ "ios": {
+  "latest": 580611,
+  "required": 0,
+  "store": "testflight"
+ }
 }
